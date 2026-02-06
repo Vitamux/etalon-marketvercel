@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-etalon-violet-100: #F5F3FF;
+  --color-etalon-violet-500: #8B5CF6;
+  --color-etalon-violet-600: #7C3AED;
+  /* Primary Vivid Violet */
+  --color-etalon-violet-700: #5B21B6;
+  /* Dark Header/Hover */
+  --color-etalon-accent: #f59e0b;
+  /* Staying Gold for 'Gold Standard' feel */
+}
+
+/* Custom Base Styles */
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+@keyframes bounce-elastic {
+  0% {
+    transform: scale(1);
+  }
+
+  30% {
+    transform: scale(1.25);
+  }
+
+  50% {
+    transform: scale(0.9);
+  }
+
+  70% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-bounce-elastic {
+  animation: bounce-elastic 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
